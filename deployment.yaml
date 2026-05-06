@@ -1,13 +1,3 @@
 template-file-path: template.yaml
-stack-name: "secure-vpc-lab"
-Parameters:
-  VpcCidr: "10.0.0.0/16"
-  PublicSubnet1Cidr: "10.0.1.0/24"
-  PublicSubnet2Cidr: "10.0.2.0/24"
-  PrivateSubnet1Cidr: "10.0.11.0/24"
-  PrivateSubnet2Cidr: "10.0.12.0/24"
-  InstanceType: "t3.micro"
-  LatestAmiId: "/aws/service/ami-amazon-linux-latest/al2023-ami-kernel-default-x86_64"
-  StudentName: "Lawson Buabassah"
-  LabName: "AWS VPC High Availability Lab"
-  ProjectTag: "secure-vpc-lab"
+parameters: {}
+tags: {}
